@@ -1,6 +1,6 @@
 {
   "note": "Upcoming source-verified career-fair dates keyed by official college name (matches the directory's school list). Single source of truth for the directory, which recomputes each school's next fair against today's date on load and drops fairs once they pass. A scheduled scraper (scripts/scrape_fairs.py) merges newly-posted future fairs additively; auto rows are tagged \"auto\": true.",
-  "last_scraped": "2026-11-24",
+  "last_scraped": "2026-12-08",
   "fairs": [
     {
       "college": "Adelphi University",
@@ -265,12 +265,30 @@
     },
     {
       "college": "Georgia Institute of Technology",
+      "name": "MS Analytics Career Fair Date(s)",
+      "date": "2027-02-05",
+      "location": "",
+      "source": "https://careerfair.gatech.edu/upcoming-career-fairs/",
+      "auto": true,
+      "scraped_at": "2026-12-08"
+    },
+    {
+      "college": "Georgia Institute of Technology",
       "name": "GT Computing Career Fair",
       "date": "2027-02-09",
       "location": "",
       "source": "https://careerfair.gatech.edu/upcoming-career-fairs/",
       "auto": true,
       "scraped_at": "2026-11-02"
+    },
+    {
+      "college": "Georgia Institute of Technology",
+      "name": "Georgia Tech All-Majors Virtual Career Fair",
+      "date": "2027-02-22",
+      "location": "",
+      "source": "https://careerfair.gatech.edu/upcoming-career-fairs/",
+      "auto": true,
+      "scraped_at": "2026-12-08"
     },
     {
       "college": "Harvard University",
