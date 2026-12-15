@@ -1,6 +1,6 @@
 {
   "note": "Upcoming source-verified career-fair dates keyed by official college name (matches the directory's school list). Single source of truth for the directory, which recomputes each school's next fair against today's date on load and drops fairs once they pass. A scheduled scraper (scripts/scrape_fairs.py) merges newly-posted future fairs additively; auto rows are tagged \"auto\": true.",
-  "last_scraped": "2026-12-08",
+  "last_scraped": "2026-12-15",
   "fairs": [
     {
       "college": "Adelphi University",
@@ -468,6 +468,15 @@
       "date": "2026-10-09",
       "location": "Pleasantville Campus",
       "source": "https://careerservices.pace.edu/"
+    },
+    {
+      "college": "Pace University",
+      "name": "Smiling student at job and internship fair with information about the fair on Fr",
+      "date": "2027-03-05",
+      "location": "",
+      "source": "https://careerservices.pace.edu/",
+      "auto": true,
+      "scraped_at": "2026-12-15"
     },
     {
       "college": "Pennsylvania State University",
@@ -944,6 +953,33 @@
       "scraped_at": "2026-08-17"
     },
     {
+      "college": "University of Delaware",
+      "name": "Spring Career & Internship Fair Thursday,",
+      "date": "2027-02-18",
+      "location": "",
+      "source": "https://www.udel.edu/students/career/career-fairs/",
+      "auto": true,
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "college": "University of Delaware",
+      "name": "Physical Therapy Career Fair Friday,",
+      "date": "2027-04-09",
+      "location": "",
+      "source": "https://www.udel.edu/students/career/career-fairs/",
+      "auto": true,
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "college": "University of Delaware",
+      "name": "Sport Management Career Fair Wednesday,",
+      "date": "2027-04-14",
+      "location": "",
+      "source": "https://www.udel.edu/students/career/career-fairs/",
+      "auto": true,
+      "scraped_at": "2026-12-15"
+    },
+    {
       "college": "University of Florida",
       "name": "Career Week / Career Showcase (Technical Day)",
       "date": "2026-09-15",
@@ -1395,6 +1431,15 @@
       "date": "2026-09-25",
       "location": "Sadler Center",
       "source": "https://www.wm.edu/offices/career/employers/recruiting-events/"
+    },
+    {
+      "college": "William & Mary",
+      "name": "Career & Internship Fair Date",
+      "date": "2027-02-19",
+      "location": "",
+      "source": "https://www.wm.edu/offices/career/employers/recruiting-events/",
+      "auto": true,
+      "scraped_at": "2026-12-15"
     },
     {
       "college": "Worcester Polytechnic Institute",
