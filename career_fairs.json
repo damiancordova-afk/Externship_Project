@@ -1,6 +1,6 @@
 {
   "note": "Upcoming source-verified career-fair dates keyed by official college name (matches the directory's school list). Single source of truth for the directory, which recomputes each school's next fair against today's date on load and drops fairs once they pass. A scheduled scraper (scripts/scrape_fairs.py) merges newly-posted future fairs additively; auto rows are tagged \"auto\": true.",
-  "last_scraped": "2026-12-15",
+  "last_scraped": "2026-12-21",
   "fairs": [
     {
       "college": "Adelphi University",
@@ -59,6 +59,24 @@
       "date": "2026-09-24",
       "location": "Brandeis campus",
       "source": "https://www.brandeis.edu/hiatt/employers/recruit/job-shadow.html"
+    },
+    {
+      "college": "Brandeis University",
+      "name": "Engage With Students Handshake Job Shadowing Why Brandeis Employer Guidelines Co",
+      "date": "2027-01-22",
+      "location": "",
+      "source": "https://www.brandeis.edu/hiatt/employers/recruit/job-shadow.html",
+      "auto": true,
+      "scraped_at": "2026-12-21"
+    },
+    {
+      "college": "Brandeis University",
+      "name": "Engage With Students Handshake Job Shadowing Why Brandeis Employer Guidelines Co",
+      "date": "2027-02-10",
+      "location": "",
+      "source": "https://www.brandeis.edu/hiatt/employers/recruit/job-shadow.html",
+      "auto": true,
+      "scraped_at": "2026-12-21"
     },
     {
       "college": "Brigham Young University",
@@ -280,6 +298,15 @@
       "source": "https://careerfair.gatech.edu/upcoming-career-fairs/",
       "auto": true,
       "scraped_at": "2026-11-02"
+    },
+    {
+      "college": "Georgia Institute of Technology",
+      "name": "Career Fair Date(s): February 16, 2027 Time: 10:00 AM – 4:00 PM Locati",
+      "date": "2027-02-16",
+      "location": "",
+      "source": "https://careerfair.gatech.edu/upcoming-career-fairs/",
+      "auto": true,
+      "scraped_at": "2026-12-21"
     },
     {
       "college": "Georgia Institute of Technology",
@@ -908,6 +935,15 @@
       "source": "https://www.ccps.uc.edu/partners/career-fairs/professional-technical-fair.html",
       "auto": true,
       "scraped_at": "2026-11-02"
+    },
+    {
+      "college": "University of Cincinnati",
+      "name": "You may ship materials in advance, and your packages will be delivered to your c",
+      "date": "2027-02-05",
+      "location": "",
+      "source": "https://www.ccps.uc.edu/partners/career-fairs/professional-technical-fair.html",
+      "auto": true,
+      "scraped_at": "2026-12-21"
     },
     {
       "college": "University of Cincinnati",
